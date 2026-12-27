@@ -42,6 +42,7 @@ The front wing mount also holds the landing gear. Pick one of three options befo
 | 1 mm | 25 mm | 1 | Front wing strut |
 | 1 mm | 20 mm | 1 | Rear wing strut |
 | 1 mm | 15.5 mm | 2 | Fin post and elevator hinge |
+| 1 mm | about 6.4 mm | 2 | Motor mount stiffeners |
 | 0.8 mm | 90 mm | 2 | Landing legs (approximate, adjust to suit) |
 | 0.5 mm | 500 mm | 1 | Elevator outline |
 | 0.5 mm | 300 mm | 2 | Wing outlines |
@@ -62,7 +63,7 @@ You also need a fine saw blade no thicker than 0.5 mm, glue, a lighter, a solder
 2. Saw through the rod in the cross slot. Cut slowly, so the carbon doesn't splinter.
 3. Test each rod in its printed part before you use any glue.
 
-The 200, 250, 300 and 500 mm rods are used at their full length.
+The 200, 250, 300 and 500 mm rods are used at their full length. The two short motor mount stiffeners have no groove in the cutter, so cut them by hand from a leftover piece of 1 mm rod.
 
 > **Safety:** wear a dust mask and eye protection when you cut carbon, and wipe up the dust with a damp cloth.
 
@@ -70,16 +71,19 @@ The 200, 250, 300 and 500 mm rods are used at their full length.
 
 ![Spar with motor mount, wing mounts and struts in the blue spacers](images/step-02-body.png)
 
-1. If you use heat-set inserts, melt them into the front wing mount now, before any carbon rod is near it. Push them in slowly from the underside with a soldering iron until they are flush.
-2. Slide the front and rear wing mounts onto the 1.5 mm spar. They are closed rings, so they must go on before the parts at the ends. The front mount is the one with the two screw holes. Point its flat screw plate down, away from the strut.
-3. Push the motor mount onto the front end of the spar.
-4. Lay the spar in the grooves of the three spacers: motor spacer, 126 mm spar spacer, back spacer.
-5. Push the parts against the spacers:
+1. Glue the two short 1 mm rods into the two channels on the front of the motor mount. They make it stiffer. They must lie flush, because the motor sits on top of them, and must not stick into the hole for the spar.
+2. If you use heat-set inserts, melt them into the front wing mount now, before any carbon rod is near it. Push them in slowly from the underside with a soldering iron until they are flush.
+3. Slide the front and rear wing mounts onto the 1.5 mm spar. They are closed rings, so they must go on before the parts at the ends. The front mount is the one with the two screw holes. Point its flat screw plate down, away from the strut.
+4. Push the motor mount onto the front end of the spar.
+5. Lay the spar in the grooves of the three spacers: motor spacer, 126 mm spar spacer, back spacer.
+6. Push the parts against the spacers:
    - The motor spacer sits between the motor mount and the front wing mount.
    - The spar spacer sits between the two wing mounts and puts them 130 mm apart, centre to centre.
    - The back spacer sits behind the rear wing mount.
-6. Put the 25 mm strut in the front mount and the 20 mm strut in the rear mount. Lay each strut in the short groove of its spacer, so both point the same way.
-7. Glue the motor mount, wing mounts and struts with small drops. Keep the glue off the spacers, and take them away once it has set.
+7. Put the 25 mm strut in the front mount and the 20 mm strut in the rear mount. Lay each strut in the short groove of its spacer, so both point the same way.
+8. Glue the motor mount, wing mounts and struts with small drops. Keep the glue off the spacers, and take them away once it has set.
+
+![The two stiffening rods in the front of the motor mount](images/motor-mount-stiffeners.png)
 
 ## Step 3: Add the wing connectors
 
@@ -122,7 +126,7 @@ The front strut is 5 mm longer, so the wing sits slightly nose up.
 
 ![Photo of the elevator on the printed jigs](images/photo-elevator-jigs.webp)
 
-1. Warm the control horn on Elevator 4 briefly with a lighter and bend it down. Do this before you add any carbon rod.
+1. Warm the control horn on Elevator 4 briefly with a lighter and bend it up, square to the part. Do this before you add any carbon rod.
 2. Lay the two elevator jigs flat on the table, point to point, and put the elevator parts in their places. The large jig is the rear edge. Elevator 2 goes where the points meet.
 3. Start the 500 mm rod at one rear corner. Run it diagonally through the cross piece to the opposite front corner.
 4. Lead the rod round in a loop to the rear edge, along the rear edge, and round in a second loop to the other front corner.
