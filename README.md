@@ -55,3 +55,7 @@ See [Choose the front wing mount](docs/BUILD.md#choose-the-front-wing-mount) for
 | `docs` | Build instructions and pictures |
 
 The size of the plane can be changed with different carbon rod lengths.
+
+## License
+
+Mini Vapor Brushless by [Faebuuuu](https://github.com/Faebuuuu) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share and adapt the files if you give credit, don't use them commercially, and share your changes under the same license. The full text is in [LICENSE](LICENSE).
