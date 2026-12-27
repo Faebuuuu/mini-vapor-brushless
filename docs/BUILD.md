@@ -95,30 +95,40 @@ The 200, 250, 300 and 500 mm rods are used at their full length. The two short m
 
 The front strut is 5 mm longer, so the wing sits slightly nose up.
 
-## Step 4: Wing outline and middle rib
+## Step 4: Build the outer ribs on the table
 
-![Wing outlines and middle rib](images/step-04-wing.png)
+![Two finished outer ribs lying flat on the table](images/step-04-outer-ribs.png)
 
-1. **Do this first:** thread two rib connectors onto each 300 mm wing rod. They are closed rings and can't go on later.
+Build both outer ribs completely before you touch the 300 mm wing rods. Once the wing outline is closed, they can't be fitted any more. The two ribs are identical.
+
+1. Cover the table with baking paper, so the glue doesn't stick to it.
+2. Thread a short rib post onto one 117 mm and one 116 mm rod.
+3. Lay rib connector A on the left and B on the right. Their flat backs lie on the table, the open slots face up, and the slotted ends point at each other.
+4. Lay the rods in the slots. The 117 mm rod is the curved one and goes in the slanted slots, away from you. The 116 mm rod goes in the straight slots.
+5. Centre the rods, because they reach only about 1.7 mm into each slot. The holes in the two connectors should be about 124.6 mm apart, centre to centre.
+6. Slide the post to the middle, then glue the rods and the post. Keep glue out of the holes in the connectors, because the wing rod has to slide through them.
+7. Build the second rib in the same way, and let both set.
+
+## Step 5: Wing outline and middle rib
+
+![Finished outer ribs threaded onto the 300 mm wing rods](images/step-05-thread-ribs.png)
+
+1. Thread one finished outer rib onto each 300 mm wing rod: push the rod through one connector, bend it round gently, and push it through the other. The open slots face the wing tip, and the rod ends come out on the flat back.
+2. Turn the ribs the right way round, with the curved rod on top:
    - Right wing: B at the front, A at the rear
    - Left wing: A at the front, B at the rear
-2. Push one end of the rod into the front connector arm, bend it round gently, and push the other end into the rear connector arm. Do the same on the other side.
-3. Check that both wing halves have the same shape, then glue the rod ends.
-4. Thread the tall rib post onto the 129.4 mm and 127.8 mm rods. The longer rod goes on top.
-5. Fit both rods between the two wing connectors. Slide the post to the middle, stand it upright and glue it.
+3. Push the ends of each rod into the front and rear wing connector arms.
+4. Check that both wing halves have the same shape, then glue the rod ends into the arms.
+
+![Outer ribs positioned with the blue U-channel spacers, and middle rib](images/step-05-wing.png)
+
+5. On one wing, clip the two U-channel spacers over the wing rod, one at the front and one at the rear. One end of each spacer sits against the tip of the wing connector.
+6. Slide the rib up to the other ends of the spacers. It now sits 44 mm from the wing connectors.
+7. Stand the rib upright and glue its connectors to the wing rod. Keep the glue off the spacers. Take them off once it has set, and repeat on the other wing.
+8. Thread the tall rib post onto the 129.4 mm and 127.8 mm rods. The longer rod goes on top.
+9. Fit both rods between the two wing connectors. Slide the post to the middle, stand it upright and glue it.
 
 > **Safety:** wear eye protection while you bend the rods. They can snap or spring out.
-
-## Step 5: Outer ribs
-
-![Outer ribs with the blue U-channel spacer](images/step-05-ribs.png)
-
-1. Clip a U-channel spacer over the wing rod, with one end against the tip of the wing connector.
-2. Slide the rib connector up to the other end of the spacer. It now sits 44 mm from the wing connector. Do this at the front and the rear.
-3. Turn the connectors so that they point at each other, with the open slots facing the wing tip, and glue them to the wing rod.
-4. Thread a short rib post onto one 117 mm and one 116 mm rod. The 117 mm rod goes on top.
-5. Fit the rods into the connector slots. They reach only about 1.7 mm into each slot, so centre them before you glue.
-6. Slide the post to the middle and glue it. Repeat on the other wing.
 
 ## Step 6: Elevator
 
