@@ -1,0 +1,174 @@
+# Build instructions
+
+In the pictures, **orange** parts are new in that step, **blue** parts are jigs that come off again, and grey parts are already in place. Left and right are as seen from behind the plane, looking forward.
+
+![Finished frame without covering](images/step-10-complete.png)
+
+## What you need
+
+### Printed parts
+
+| Group | Parts |
+|---|---|
+| Body | Motor mount, front wing mount, rear wing mount, tail assembly |
+| Wing | 2 wing connectors, 1 tall middle rib post, 2 short outer rib posts, 2 rib connectors A, 2 rib connectors B |
+| Elevator | Elevator 1 left, Elevator 1 right, Elevator 2 (cross piece), Elevator 3, Elevator 4 (with control horn) |
+| Fin | Vertistab main, 2 fin spacers |
+| Landing gear | Landing gear, landing glides A and B, aft landing gear |
+| Holders | Servo holder, ESC holder, battery holder |
+| Jigs | Multi rod cutter, motor spacer, 126 mm spar spacer, back spacer, 2 U-channel rib spacers, elevator jigs 1 and 2 |
+
+### Carbon rods
+
+| Diameter | Length | Pieces | Used for |
+|---|---|---|---|
+| 1.5 mm | 200 mm | 1 | Body spar |
+| 1 mm | 25 mm | 1 | Front wing strut |
+| 1 mm | 20 mm | 1 | Rear wing strut |
+| 1 mm | 15.5 mm | 2 | Fin post and elevator hinge |
+| 0.8 mm | 90 mm | 2 | Landing legs (approximate, adjust to suit) |
+| 0.5 mm | 500 mm | 1 | Elevator outline |
+| 0.5 mm | 300 mm | 2 | Wing outlines |
+| 0.5 mm | 250 mm | 1 | Fin outline |
+| 0.5 mm | 129.4 mm | 1 | Middle rib, top |
+| 0.5 mm | 127.8 mm | 1 | Middle rib, bottom |
+| 0.5 mm | 117 mm | 2 | Outer ribs, top |
+| 0.5 mm | 116 mm | 2 | Outer ribs, bottom |
+| 0.5 mm | 12 mm | 4 | Wing connector braces |
+
+You also need a fine saw blade no thicker than 0.5 mm, glue, a lighter, thin covering film, small screws and hook-and-loop tape.
+
+## Step 1: Cut the rods
+
+![Rod cutter with one labelled groove for each length](images/step-01-cutter.png)
+
+1. Lay the rod in the groove with its length on it and push it against the closed end.
+2. Saw through the rod in the cross slot. Cut slowly, so the carbon doesn't splinter.
+3. Test each rod in its printed part before you use any glue.
+
+The 200, 250, 300 and 500 mm rods are used at their full length.
+
+> **Safety:** wear a dust mask and eye protection when you cut carbon, and wipe up the dust with a damp cloth.
+
+## Step 2: Build the body
+
+![Spar with motor mount, wing mounts and struts in the blue spacers](images/step-02-body.png)
+
+1. Slide the front and rear wing mounts onto the 1.5 mm spar. They are closed rings, so they must go on before the parts at the ends. The front mount is the one with the two screw holes.
+2. Push the motor mount onto the front end of the spar.
+3. Lay the spar in the grooves of the three spacers: motor spacer, 126 mm spar spacer, back spacer.
+4. Push the parts against the spacers:
+   - The motor spacer sits between the motor mount and the front wing mount.
+   - The spar spacer sits between the two wing mounts and puts them 130 mm apart, centre to centre.
+   - The back spacer sits behind the rear wing mount.
+5. Put the 25 mm strut in the front mount and the 20 mm strut in the rear mount. Lay each strut in the short groove of its spacer, so both point the same way.
+6. Glue the motor mount, wing mounts and struts with small drops. Keep the glue off the spacers, and take them away once it has set.
+
+## Step 3: Add the wing connectors
+
+![Wing connectors with braces on the struts](images/step-03-connectors.png)
+
+1. Glue two 12 mm braces into the lower slots of each wing connector.
+2. Push the connectors onto the struts. The rib slots of the front and rear connector must face each other.
+3. Look along the spar from behind. Both connectors must line up before you glue them.
+
+The front strut is 5 mm longer, so the wing sits slightly nose up.
+
+## Step 4: Wing outline and middle rib
+
+![Wing outlines and middle rib](images/step-04-wing.png)
+
+1. **Do this first:** thread two rib connectors onto each 300 mm wing rod. They are closed rings and can't go on later.
+   - Right wing: B at the front, A at the rear
+   - Left wing: A at the front, B at the rear
+2. Push one end of the rod into the front connector arm, bend it round gently, and push the other end into the rear connector arm. Do the same on the other side.
+3. Check that both wing halves have the same shape, then glue the rod ends.
+4. Thread the tall rib post onto the 129.4 mm and 127.8 mm rods. The longer rod goes on top.
+5. Fit both rods between the two wing connectors. Slide the post to the middle, stand it upright and glue it.
+
+> **Safety:** wear eye protection while you bend the rods. They can snap or spring out.
+
+## Step 5: Outer ribs
+
+![Outer ribs with the blue U-channel spacer](images/step-05-ribs.png)
+
+1. Clip a U-channel spacer over the wing rod, with one end against the tip of the wing connector.
+2. Slide the rib connector up to the other end of the spacer. It now sits 44 mm from the wing connector. Do this at the front and the rear.
+3. Turn the connectors so that they point at each other, with the open slots facing the wing tip, and glue them to the wing rod.
+4. Thread a short rib post onto one 117 mm and one 116 mm rod. The 117 mm rod goes on top.
+5. Fit the rods into the connector slots. They reach only about 1.7 mm into each slot, so centre them before you glue.
+6. Slide the post to the middle and glue it. Repeat on the other wing.
+
+## Step 6: Elevator
+
+![Elevator on its two blue jigs, front on the left](images/step-06-elevator.png)
+
+![Photo of the elevator on the printed jigs](images/photo-elevator-jigs.webp)
+
+1. Warm the control horn on Elevator 4 briefly with a lighter and bend it down. Do this before you add any carbon rod.
+2. Lay the two elevator jigs flat on the table, point to point, and put the elevator parts in their places. The large jig is the rear edge. Elevator 2 goes where the points meet.
+3. Start the 500 mm rod at one rear corner. Run it diagonally through the cross piece to the opposite front corner.
+4. Lead the rod round in a loop to the rear edge, along the rear edge, and round in a second loop to the other front corner.
+5. Run it diagonally back through the cross piece to the last rear corner.
+6. Even out the two loops, then glue the rod at each printed part. Keep the glue off the jigs, and lift the elevator off once it has set.
+
+## Step 7: Tail and fin
+
+![Tail assembly with elevator and fin](images/step-07-tail.png)
+
+1. Glue the tail assembly onto the rear end of the spar. Its upright tube must be parallel to the wing struts.
+2. Join the elevator to the tail with one 15.5 mm rod as the hinge. Glue the rod only to the elevator parts, so the hinge stays free.
+3. Glue the other 15.5 mm rod into the Vertistab main part. This is the fin post.
+4. Bend the 250 mm rod into a loop and glue both ends into the Vertistab main part.
+5. Put one fin spacer on the post, push the post through the tail tube, and glue the second spacer to the post underneath. Keep glue out of the tube.
+6. Check that the fin and the elevator both move freely.
+
+## Step 8: Landing gear
+
+![Landing gear, legs and glides](images/step-08-gear.png)
+
+1. Snap the landing gear onto the spar from below, at the front wing mount.
+2. Fix it with two small screws. The holes are 2 mm in the wing mount and 1.4 mm in the landing gear.
+3. Glue the two 90 mm legs into the landing gear. Use very little glue, and wipe off anything that comes out at the edge.
+4. Glue glide A onto the right leg and glide B onto the left leg, with their round ends facing forward. Set both flat to the ground before the glue sets.
+
+The legs are a weak spot: they tend to snap where they leave the printed part. Keep spare rods ready.
+
+## Step 9: Holders and electronics
+
+![ESC holder and servo holder on the spar](images/step-09-holders.png)
+
+1. Screw the motor to the motor mount with its three screws.
+2. Clip the ESC holder and the servo holder onto the spar. In the model, their centres are about 67 mm and 122 mm behind the front end of the spar.
+3. Clip on the battery holder and stick hook-and-loop tape to it.
+4. Screw the two servos to the servo holder, and fix the ESC and the receiver.
+5. Connect everything **without the prop** and check that the motor turns the right way.
+6. Centre the servos, then link one to the horn on the fin and the other to the horn on Elevator 4.
+
+Don't glue the holders yet. You may need to move them to balance the plane.
+
+## Step 10: Covering
+
+![Photo of the covered fin](images/photo-fin.webp)
+
+1. Cut the film slightly larger than each frame.
+2. Put a thin line of glue on the outline rod and lay the film on without pulling it tight. Too much tension twists the frame.
+3. Cover both wing halves, the elevator and the fin. The wing film lies on top of the ribs.
+4. Let the glue dry, then trim the film a few millimetres outside the rod.
+
+The elevator is easier to cover flat on the table, before Step 7.
+
+## Before the first flight
+
+- [ ] Both wing halves have the same shape and height
+- [ ] The elevator is level with the wing, and the fin stands upright
+- [ ] Fin and elevator move freely and return to centre
+- [ ] The controls move the right way
+- [ ] The prop is on the right way round and spins freely
+- [ ] The plane balances with the battery fitted
+
+## Not documented yet
+
+- The exact balance point
+- The position of the battery holder and the aft landing gear
+- The control links from the servos to the fin and elevator
