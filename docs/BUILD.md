@@ -18,6 +18,22 @@ In the pictures, **orange** parts are new in that step, **blue** parts are jigs 
 | Holders | Servo holder, ESC holder, battery holder |
 | Jigs | Multi rod cutter, motor spacer, 126 mm spar spacer, back spacer, 2 U-channel rib spacers, elevator jigs 1 and 2 |
 
+### Choose the front wing mount
+
+The front wing mount also holds the landing gear. Pick one of three options before you start:
+
+![Front mount options: with inserts, without inserts, rear mount](images/front-mount-options.png)
+
+| Option | Print | You also need |
+|---|---|---|
+| **With heat-set inserts** (left, standard) | `Wing Mount front`, already on the print plate | 2 M1.4 heat-set inserts, 2 M1.4 screws |
+| **Without inserts** (middle) | [`Wing Mount front (no inserts)`](../stl/options/Wing%20Mount%20front%20%28no%20inserts%29.stl) | 2 M1.4 screws |
+| **No landing gear** (right) | `Wing Mount back` twice, one for the front and one for the rear | Nothing |
+
+- **With heat-set inserts:** the holes are 2 mm wide and 2 mm deep, so use inserts made for a 2 mm hole and no longer than 2 mm. This is the best choice if you want to take the landing gear off again.
+- **Without inserts:** the holes are 1.2 mm wide, and the screws cut their own thread in the plastic. Don't overtighten them.
+- **No landing gear:** the rear mount has the same length and strut height as the front one, so the wing stays the same. Leave out the landing gear, the glides and the two 90 mm rods. The plane is lighter, but has to be hand launched and landed on its belly.
+
 ### Carbon rods
 
 | Diameter | Length | Pieces | Used for |
@@ -36,7 +52,7 @@ In the pictures, **orange** parts are new in that step, **blue** parts are jigs 
 | 0.5 mm | 116 mm | 2 | Outer ribs, bottom |
 | 0.5 mm | 12 mm | 4 | Wing connector braces |
 
-You also need a fine saw blade no thicker than 0.5 mm, glue, a lighter, thin covering film, small screws and hook-and-loop tape.
+You also need a fine saw blade no thicker than 0.5 mm, glue, a lighter, a soldering iron for the heat-set inserts, thin covering film, small screws and hook-and-loop tape.
 
 ## Step 1: Cut the rods
 
@@ -54,15 +70,16 @@ The 200, 250, 300 and 500 mm rods are used at their full length.
 
 ![Spar with motor mount, wing mounts and struts in the blue spacers](images/step-02-body.png)
 
-1. Slide the front and rear wing mounts onto the 1.5 mm spar. They are closed rings, so they must go on before the parts at the ends. The front mount is the one with the two screw holes.
-2. Push the motor mount onto the front end of the spar.
-3. Lay the spar in the grooves of the three spacers: motor spacer, 126 mm spar spacer, back spacer.
-4. Push the parts against the spacers:
+1. If you use heat-set inserts, melt them into the front wing mount now, before any carbon rod is near it. Push them in slowly from the underside with a soldering iron until they are flush.
+2. Slide the front and rear wing mounts onto the 1.5 mm spar. They are closed rings, so they must go on before the parts at the ends. The front mount is the one with the two screw holes. Point its flat screw plate down, away from the strut.
+3. Push the motor mount onto the front end of the spar.
+4. Lay the spar in the grooves of the three spacers: motor spacer, 126 mm spar spacer, back spacer.
+5. Push the parts against the spacers:
    - The motor spacer sits between the motor mount and the front wing mount.
    - The spar spacer sits between the two wing mounts and puts them 130 mm apart, centre to centre.
    - The back spacer sits behind the rear wing mount.
-5. Put the 25 mm strut in the front mount and the 20 mm strut in the rear mount. Lay each strut in the short groove of its spacer, so both point the same way.
-6. Glue the motor mount, wing mounts and struts with small drops. Keep the glue off the spacers, and take them away once it has set.
+6. Put the 25 mm strut in the front mount and the 20 mm strut in the rear mount. Lay each strut in the short groove of its spacer, so both point the same way.
+7. Glue the motor mount, wing mounts and struts with small drops. Keep the glue off the spacers, and take them away once it has set.
 
 ## Step 3: Add the wing connectors
 
@@ -125,10 +142,12 @@ The front strut is 5 mm longer, so the wing sits slightly nose up.
 
 ## Step 8: Landing gear
 
+Skip this step if you chose the option without landing gear.
+
 ![Landing gear, legs and glides](images/step-08-gear.png)
 
 1. Snap the landing gear onto the spar from below, at the front wing mount.
-2. Fix it with two small screws. The holes are 2 mm in the wing mount and 1.4 mm in the landing gear.
+2. Fix it from below with two M1.4 screws, 3 to 4 mm long. They go through the landing gear into the inserts, or straight into the plastic if you chose the mount without inserts. If a screw is tight in the landing gear, open that hole slightly with a 1.5 mm drill.
 3. Glue the two 90 mm legs into the landing gear. Use very little glue, and wipe off anything that comes out at the edge.
 4. Glue glide A onto the right leg and glide B onto the left leg, with their round ends facing forward. Set both flat to the ground before the glue sets.
 

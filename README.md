@@ -23,6 +23,14 @@ A tiny indoor RC plane with a 3D printed and carbon rod frame, covered with thin
 
 If you print single STL files, note the quantity in the file name, such as `(print 2)`.
 
+## Landing gear options
+
+- **With M1.4 heat-set inserts:** the standard front wing mount on the print plate
+- **Without inserts:** print the front wing mount from `stl/options` instead, the screws go straight into the plastic
+- **No landing gear:** print the rear wing mount twice and use one at the front
+
+See [Choose the front wing mount](docs/BUILD.md#choose-the-front-wing-mount) for details.
+
 ## Parts used
 
 - 0702 23000 kV motor
@@ -31,6 +39,7 @@ If you print single STL files, note the quantity in the file name, such as `(pri
 - 2 Spektrum servos, 1.5 g each
 - 3-channel receiver and ESC
 - Carbon rods: see the [cutting list](docs/BUILD.md#carbon-rods)
+- 2 M1.4 heat-set inserts and 2 M1.4 screws for the landing gear, or one of the [options without inserts](docs/BUILD.md#choose-the-front-wing-mount)
 - Thin covering film, glue and small screws
 
 ## Folders
@@ -39,6 +48,7 @@ If you print single STL files, note the quantity in the file name, such as `(pri
 |---|---|
 | `print-plate` | 3MF with all parts and jigs, ready to slice |
 | `stl/plane-parts` | One STL for each plane part |
+| `stl/options` | Front wing mount without heat-set inserts |
 | `stl/build-jigs` | Rod cutter, spacers and elevator jigs |
 | `step` | STEP files of the assembly and of all parts, for any CAD program |
 | `cad` | Parametric SolidCraft files. Keep the `parts` folder next to the two main files. |
