@@ -53,7 +53,7 @@ The front wing mount also holds the landing gear. Pick one of three options befo
 | 0.5 mm | 116 mm | 2 | Outer ribs, bottom |
 | 0.5 mm | 12 mm | 4 | Wing connector braces |
 
-You also need a fine saw blade no thicker than 0.5 mm, glue, a lighter, a soldering iron for the heat-set inserts, thin covering film, small screws and hook-and-loop tape.
+You also need a fine saw blade no thicker than 0.5 mm, small PCB drill bits (0.6, 0.9, 1.1 and 1.6 mm) with a pin vise, glue, a lighter, a soldering iron for the heat-set inserts, thin covering film, small screws and hook-and-loop tape.
 
 ## Step 1: Cut the rods
 
@@ -61,7 +61,12 @@ You also need a fine saw blade no thicker than 0.5 mm, glue, a lighter, a solder
 
 1. Lay the rod in the groove with its length on it and push it against the closed end.
 2. Saw through the rod in the cross slot. Cut slowly, so the carbon doesn't splinter.
-3. Test each rod in its printed part before you use any glue.
+3. Printed holes often come out too small. Drill them to size with small PCB drill bits. Turn the bit by hand in a pin vise and keep it straight, because PCB bits snap easily.
+   - 0.5 mm rods: 0.6 mm bit
+   - 0.8 mm rods: 0.9 mm bit
+   - 1 mm rods: 1.1 mm bit
+   - 1.5 mm rod: 1.6 mm bit
+4. Test each rod in its printed part before you use any glue.
 
 The 200, 250, 300 and 500 mm rods are used at their full length. The two short motor mount stiffeners have no groove in the cutter, so cut them by hand from a leftover piece of 1 mm rod.
 
