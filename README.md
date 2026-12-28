@@ -8,7 +8,7 @@ A tiny indoor RC plane with a 3D printed and carbon rod frame, covered with thin
 
 ## Quick start
 
-1. Print [Mini Vapor Brushless Print Plate.3mf](print-plate/Mini%20Vapor%20Brushless%20Print%20Plate.3mf). It holds every part and jig in print orientation (36 pieces, 137 × 81 mm).
+1. Print [Mini Vapor Brushless Print Plate.3mf](print-plate/Mini%20Vapor%20Brushless%20Print%20Plate.3mf). It holds the parts and jigs in print orientation (36 pieces, 137 × 81 mm). It has only one ESC holder, so also print [ESC Holder.stl](stl/plane-parts/ESC%20Holder.stl) once more for the receiver.
 2. Cut the carbon rods with the printed rod cutter.
 3. Follow the [build instructions](docs/BUILD.md).
 
