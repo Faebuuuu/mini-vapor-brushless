@@ -4,6 +4,8 @@ In the pictures, **orange** parts are new in that step, **blue** parts are jigs 
 
 ![Finished frame without covering](images/step-10-complete.png)
 
+The [assembly video](mini-vapor-assembly.mp4) shows the same steps as an animation (4 minutes, no sound).
+
 ## What you need
 
 ### Printed parts
@@ -56,18 +58,20 @@ The front wing mount also holds the landing gear. Pick one of three options befo
 | 0.5 mm | 116 mm | 2 | Outer ribs, bottom |
 | 0.5 mm | 12 mm | 4 | Wing connector braces |
 
-You also need a fine saw blade no thicker than 0.5 mm, small PCB drill bits (0.5, 0.8, 1 and 1.5 mm) with a pin vise, glue, a lighter, a soldering iron for the heat-set inserts, thin covering film, small screws and hook-and-loop tape.
+You also need a cutter knife with a cutting mat (or a fine saw blade no thicker than 0.5 mm), small PCB drill bits (0.5, 0.8, 1 and 1.5 mm) with a pin vise, glue for the frame, spray glue for the covering (3M Super 77 or similar), a lighter, a soldering iron for the heat-set inserts, thin cling film or another thin, flexible plastic film, small screws, and 1 small, thin elastic hair tie for the battery.
 
 ## Step 1: Cut the rods and drill the holes
 
 ![Rod cutter with one labelled groove for each length](images/step-01-cutter.png)
 
-1. Lay the rod in the groove with its length on it and push it against the closed end.
-2. Saw through the rod in the cross slot. Cut slowly, so the carbon doesn't splinter.
+1. Lay the rod in the groove of the printed rod cutter with its length on it, and push it against the closed end.
+2. Put a cutter knife in the cross slot and roll the rod under the blade with light pressure until it is cut through.
 3. Printed holes often come out too small. Drill the holes for the rods to size with small PCB drill bits of exactly the rod diameter: 0.5, 0.8, 1 or 1.5 mm. Turn the bit by hand in a pin vise and keep it straight, because PCB bits snap easily.
 4. Test each rod in its printed part before you use any glue.
 
-The cutter has no groove for the 200, 250, 300 and 500 mm rods. Buy them in that length, or measure and cut them by hand. The two short motor mount stiffeners have no groove either. Cut them by hand from a leftover piece of 1 mm rod.
+A fine saw blade in the cross slot works too. Saw slowly, so the carbon doesn't splinter.
+
+The rod cutter has no groove for the 200, 250, 300 and 500 mm rods. Buy them in that length, or measure them with a ruler and roll them under the knife on a cutting mat. The two short motor mount stiffeners have no groove either. Cut them the same way from a leftover piece of 1 mm rod.
 
 > **Safety:** wear a dust mask and eye protection when you cut carbon, and wipe up the dust with a damp cloth.
 
@@ -174,7 +178,7 @@ Skip this step if you chose the option without landing gear.
 2. Fix it from below with two M1.4 screws, 3 to 4 mm long. They go through the landing gear into the inserts, or straight into the plastic if you chose the mount without inserts. If a screw is tight in the landing gear, open that hole slightly with a 1.5 mm drill.
 3. Glue the two 90 mm legs into the landing gear. Use very little glue, and wipe off anything that comes out at the edge.
 4. Glue glide A onto the right leg and glide B onto the left leg, with their round ends facing forward. The glides stand upright on their edge, like skates, with the flat side facing out. Line both up with the spar before the glue sets.
-5. Cut a 20 mm piece of 0.8 mm rod for the tail skid. You can use the 20 mm groove of the cutter. Push it into the arm of the aft landing gear, but don't glue it yet.
+5. Cut a 20 mm piece of 0.8 mm rod for the tail skid. You can use the 20 mm groove of the rod cutter. Push it into the arm of the aft landing gear, but don't glue it yet.
 6. Stand the plane on a table and hold the elevator in neutral, in line with the spar. It must not touch the table. In the model, a 12 mm rod is just long enough, and 20 mm leaves a gap of about 8 mm. If the elevator touches, use a longer rod. Then glue the rod in.
 
 ![Tail skid on the table, with a gap under the elevator](images/step-08-tail-skid.png)
@@ -187,7 +191,7 @@ The legs are a weak spot: they tend to snap where they leave the printed part. K
 
 1. Screw the motor to the motor mount with its three screws.
 2. Clip the first ESC holder onto the spar right behind the front wing mount. Turn it so its flat plate lies on top of the spar.
-3. Clip the battery holder on right behind it, with its plate below the spar. Stick hook-and-loop tape to the underside.
+3. Clip the battery holder on right behind it, with its plate below the spar. One small, thin elastic hair tie holds the battery against the underside. The holder has hooks at its corners for it.
 4. Clip the servo holder on with its plate below the spar. In the model, its centre is about 122 mm behind the front end of the spar.
 5. Clip the second ESC holder on for the receiver, about 10 mm in front of the servo holder. Its plate lies on top of the spar, like the first one.
 6. Screw the two servos to the servo holder. Fix the ESC and the receiver on top of their holders.
@@ -200,10 +204,14 @@ Don't glue the holders yet. You may need to move them to balance the plane.
 
 ![Photo of the covered fin](images/photo-fin.webp)
 
+Normal thin cling film works well, and so do other thin, flexible plastic films. A spray glue such as 3M Super 77 is perfect for sticking it on.
+
 1. Cut the film slightly larger than each frame.
-2. Put a thin line of glue on the outline rod and lay the film on without pulling it tight. Too much tension twists the frame.
+2. Cover the electronics and the hinges, so no glue gets on them. Spray a thin coat of glue on the side of the frame that gets the film, and lay the film on without pulling it tight. Too much tension twists the frame.
 3. Cover both wing halves, the fin and, if you haven't done it yet, the elevator. The wing film lies on top of the ribs.
 4. Let the glue dry, then trim the film a few millimetres outside the rod.
+
+> **Safety:** spray glue is very flammable. Use it in a well-ventilated place, away from flames and sparks.
 
 ## Before the first flight
 
@@ -218,4 +226,4 @@ Don't glue the holders yet. You may need to move them to balance the plane.
 
 - The exact balance point
 - The control links from the servos to the fin and elevator
-- The exact film, glue and screws
+- The glue for the frame and the exact screws

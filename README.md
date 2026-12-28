@@ -4,12 +4,14 @@ A tiny indoor RC plane with a 3D printed and carbon rod frame, covered with thin
 
 ![Finished Mini Vapor held in a hand](docs/images/photo-plane.webp)
 
-**[Build instructions](docs/BUILD.md)**
+**[Build instructions](docs/BUILD.md)** · **[Assembly video](docs/mini-vapor-assembly.mp4)** (4 minutes, no sound)
+
+[![Assembly video](docs/images/assembly-video.png)](docs/mini-vapor-assembly.mp4)
 
 ## Quick start
 
 1. Print [Mini Vapor Brushless Print Plate.3mf](print-plate/Mini%20Vapor%20Brushless%20Print%20Plate.3mf). It holds the parts and jigs in print orientation (36 pieces, 137 × 81 mm). It has only one ESC holder, so also print [ESC Holder.stl](stl/plane-parts/ESC%20Holder.stl) once more for the receiver.
-2. Cut the carbon rods with the printed rod cutter.
+2. Cut the carbon rods with a cutter knife in the printed rod cutter.
 3. Follow the [build instructions](docs/BUILD.md).
 
 ![Print plate with all parts and jigs](docs/images/print-plate.png)
@@ -35,12 +37,13 @@ See [Choose the front wing mount](docs/BUILD.md#choose-the-front-wing-mount) for
 
 - 0702 23000 kV motor
 - HQ 2 inch Ultralight prop
-- 70 to 200 mAh battery
+- 70 to 200 mAh battery, held on with 1 small, thin elastic hair tie
 - 2 Spektrum servos, 1.5 g each
 - 3-channel receiver and ESC
 - Carbon rods: see the [cutting list](docs/BUILD.md#carbon-rods)
 - 2 M1.4 heat-set inserts and 2 M1.4 screws for the landing gear, or one of the [options without inserts](docs/BUILD.md#choose-the-front-wing-mount)
-- Thin covering film, glue and small screws
+- Thin cling film or another thin, flexible plastic film for the covering
+- Spray glue for the covering (3M Super 77 or similar), glue for the frame, and small screws
 
 ## Folders
 
